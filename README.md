@@ -54,10 +54,9 @@ For moves marked `Air OK`, the script binds the ground version. It includes the 
 | `NumpadEnter` | Tyrant Rave ver. beta `632146H` |
 | `NumpadAdd` | Dragon Install `214214H` (ground activation) |
 | `NumpadSub` | DI Tyrant Rave ver. beta `632146H` (requires Dragon Install) |
-| `Numpad0` | Activate Instant Kill Mode with `P+K+S+H` while grounded and neutral |
 | `NumpadDot` | Branding Breach `236236H` after Instant Kill Mode |
 
-Base Special Moves follow Dustloop's move-list order on `Numpad1`-`Numpad9`; the conditional Knockdown follow-up uses `Shift+Numpad3` with Volcanic Viper. Overdrives use `NumpadEnter`, `NumpadAdd`, `NumpadSub`, `NumpadMult`, and `NumpadDiv` in move-list order. Instant Kill Mode and the IK attack use `Numpad0` and `NumpadDot`. `F6`-`F12` remain available as left-position finisher overflow slots for characters that need more bindings. Right-position scripts can use the keyboard's opposite-side layout when added later.
+Base Special Moves follow Dustloop's move-list order on `Numpad1`-`Numpad9`; the conditional Knockdown follow-up uses `Shift+Numpad3` with Volcanic Viper. Overdrives use `NumpadEnter`, `NumpadAdd`, and `NumpadSub` in move-list order. Instant Kill activation remains universal with `P+K+S+H` and is not scripted; Sol's character-specific Branding Breach uses `NumpadDot`. `F6`-`F12` remain available as left-position finisher overflow slots for characters that need more bindings. Right-position scripts can use the keyboard's opposite-side layout when added later.
 
 ### Dragon Install Variants
 
@@ -68,6 +67,6 @@ Several Special Moves use the same command during Dragon Install but receive enh
 - Bandit Bringer requires holding K. The initial script holds the mapped `U` key for 300 ms; adjust after testing if needed.
 - Ground Viper requires rapid directional/button mashing to extend its distance and hit count. Its hotkey sends the initial `214S` only, so mash during the move.
 - The Break hotkey starts a neutral jump and waits 100 ms before sending `214K`; tune the wait if the input is too early or late.
-- Instant Kill uses two common keys: press `Numpad0` to enter IK Mode, then `NumpadDot` for Branding Breach. IK Mode requires a grounded, neutral state; the attack requires the proper match conditions.
+- Instant Kill activation uses the universal grounded-neutral `P+K+S+H` input and is not a character hotkey. `NumpadDot` sends Branding Breach with `236236H` after IK Mode is active.
 
 The initial Sol script should be tested in-game before creating another character file or adding a right-position mirror.

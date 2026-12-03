@@ -22,7 +22,6 @@ HotkeyText := "Sol Badguy - Left Position`n"
 . "NumpadEnter ~ Tyrant Rave ver. beta [632146H]`n"
 . "NumpadAdd ~ Dragon Install [214214H]`n"
 . "NumpadSub ~ DI Tyrant Rave ver. beta [632146H] (during Dragon Install)`n"
-. "Numpad0 ~ Activate Instant Kill Mode [P+K+S+H] (grounded neutral)`n"
 . "NumpadDot ~ Branding Breach [236236H] (after Instant Kill Mode)`n"
 . "`nDuring Dragon Install, the matching specials above use their DI-enhanced versions.`n"
 
@@ -157,20 +156,6 @@ Send {Left down}
 Send {Down up}
 Send {Right down}
 Send {Left up}O{Right up}
-return
-
-;=======================================================================================
-;INSTANT KILL - SHARED NUMPAD FINISHER KEYS
-;=======================================================================================
-
-; Activate Instant Kill Mode - P+K+S+H while grounded and neutral.
-; P=J, K=U, S=I, H=O. Dust is not part of this input.
-Numpad0::
-SetKeyDelay, 0
-Send {J down}{U down}{I down}{O down}
-Sleep, 50
-Send {J up}{U up}{I up}{O up}
-SetKeyDelay, 50, 50
 return
 
 ; Branding Breach - 236236H (requires Instant Kill Mode; H=O)
